@@ -1,0 +1,9 @@
+FormulaApp
+
+This native Android application, developed in Java, was created as an academic project focused on education and productivity (STEM). Its primary objective is to empower students and professionals to not only consult standard Physics and Mathematics formulas but also to create, customize, and store their own equations dynamically. This flexibility allows the application to function as a programmable calculator tailored to the user's specific needs, bridging the gap between theoretical study and practical application.
+
+The system architecture leverages Room Database (SQLite) for robust local data persistence, structured around four main relational entities: Categories (for organizing subjects), Formulas (which store the core mathematical logic), Variables (defining dynamic input parameters), and History (for logging calculation records). This design ensures that the application operates entirely offline, keeping the user's data secure and accessible at all times without requiring an internet connection.
+
+A key differentiator of this project is its formula creation interface, inspired by gamification principles commonly found in language-learning apps. Instead of typing complex text strings, the user employs a system of visual "blocks" (UI Chips) to assemble equations by selecting variables and operators. The mathematical processing is handled by the exp4j library, which interprets this visual construction and performs calculations in real-time, automatically generating the specific input fields required for each custom variable defined by the user.
+
+Developed by Marcus7433 and eduardotm.
